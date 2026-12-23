@@ -12,6 +12,14 @@
 .hand .card .name{font-size:clamp(12px,1.2vw,15px);overflow-wrap:anywhere}
 .hand .card .desc{font-size:clamp(10px,1vw,12px);overflow-wrap:anywhere}
 @media(max-width:600px){.hand{justify-content:flex-start;gap:7px;padding:24px 10px 16px}.hand .card,.hand .card:nth-child(n){flex:0 0 112px;min-width:112px;max-width:112px;margin:0}.hand .card .art{height:68px}}
+/* Make every hand card exactly the same outer and inner size */
+#hand{align-items:flex-end}
+#hand>.card{box-sizing:border-box!important;flex:0 0 142px!important;width:142px!important;min-width:142px!important;max-width:142px!important;height:218px!important;min-height:218px!important;max-height:218px!important;padding:10px!important;align-self:flex-end;overflow:hidden}
+#hand>.card>.art{box-sizing:border-box;width:100%;height:78px!important;min-height:78px!important;max-height:78px!important;flex:0 0 78px!important;object-fit:contain}
+#hand>.card>.cost{flex:0 0 25px}
+#hand>.card>.name{height:20px;min-height:20px;max-height:20px;line-height:20px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#hand>.card>.desc{height:42px;min-height:42px;max-height:42px;line-height:1.35;overflow:hidden}
+@media(max-width:600px){#hand>.card{flex-basis:142px!important;width:142px!important;min-width:142px!important;max-width:142px!important;height:218px!important;min-height:218px!important;max-height:218px!important}}
 </style></head><body><main class="app">
 <header class="top"><div><div class="brand">⚔ ダンジョンカードバトル</div><div class="muted small">デッキ構築 × ダンジョン探索RPG</div></div><div class="row"><span>🪙 <b id="money">100</b></span><span>Lv.<b id="level">1</b></span><span>EXP <b id="exp">0</b></span></div></header>
 <nav class="nav" id="nav"><button data-tab="town" class="active">街</button><button data-tab="dungeon">ダンジョン</button><button data-tab="deck">デッキ</button><button data-tab="cards">カード図鑑</button><button data-tab="jobs">ジョブ</button><button data-tab="equipment">装備</button><button data-tab="quests">依頼</button><button data-tab="records">記録</button></nav>
